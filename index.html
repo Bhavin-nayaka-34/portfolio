@@ -4,7 +4,15 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Bhavin – UI/UX Designer</title>
+  <title>Bhavin – UI/UX Designer in Ahmedabad</title>
+  <meta name="description" content="Bhavin is a junior UI/UX designer in Ahmedabad. See Figma case studies for Zudio, Instagram and Spotify, and get in touch for junior roles or freelance work.">
+  <meta name="theme-color" content="#3d5afe">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Bhavin – UI/UX Designer">
+  <meta property="og:description" content="Figma case studies and redesigns by Bhavin, a junior UI/UX designer in Ahmedabad.">
+  <meta property="og:image" content="https://bhavin-nayaka-34.github.io/portfolio/Zudio_Case_Study_Thumbnail.png">
+  <meta property="og:url" content="https://bhavin-nayaka-34.github.io/portfolio/">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link
     href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=DM+Sans:wght@400;500&display=swap"
@@ -718,6 +726,56 @@
       }
     }
 
+    .skip {
+      position: absolute;
+      left: -999px;
+      top: 8px;
+      background: var(--accent);
+      color: var(--accent-ink);
+      padding: 8px 14px;
+      border-radius: 8px;
+      z-index: 10
+    }
+
+    .skip:focus {
+      left: 8px
+    }
+
+    .facts {
+      margin: 0 0 16px;
+      display: grid;
+      gap: 8px
+    }
+
+    .facts div {
+      display: grid;
+      grid-template-columns: 7.5em 1fr;
+      gap: 10px
+    }
+
+    .facts dt {
+      font-weight: 500
+    }
+
+    .facts dd {
+      margin: 0;
+      color: var(--muted)
+    }
+
+    .tools {
+      margin: 24px 0 0;
+      color: var(--muted)
+    }
+
+    .tools b {
+      color: var(--ink);
+      font-weight: 500
+    }
+
+    .contact .btn {
+      margin-bottom: 14px
+    }
+
     #N {
       font-size: 35px;
       font-weight: bold;
@@ -728,6 +786,7 @@
 
 <body>
   <div class="page">
+    <a class="skip" href="#work">Skip to my work</a>
     <header class="wrap">
       <a class="logo" href="#top" id="N">Bhavin</a>
       <nav aria-label="Main"><a href="#skills">Skills</a><a href="#work">Work</a><a href="#journey">Journey</a><a
@@ -768,39 +827,24 @@
       <div class="wrap">
         <h2>Skills</h2>
         <div class="cards">
-          <div class="card"><i aria-hidden="true">✏️</i>
-            <h3>Wireframing</h3>
-            <p>Quick low-fidelity layouts to test ideas early.</p>
+          <div class="card">
+            <h3>Research &amp; testing</h3>
+            <p>Finding the real problem first, then watching people use the prototype and fixing what confuses them.</p>
           </div>
-          <div class="card"><i aria-hidden="true">🖥️</i>
-            <h3>Prototyping</h3>
-            <p>Clickable Figma flows that feel like the real app.</p>
+          <div class="card">
+            <h3>Wireframes &amp; prototypes</h3>
+            <p>Low-fidelity layouts to test ideas early, then clickable Figma flows that feel like the real app.</p>
           </div>
-          <div class="card"><i aria-hidden="true">🔍</i>
-            <h3>User research</h3>
-            <p>Finding the real problem before drawing screens.</p>
-          </div>
-          <div class="card"><i aria-hidden="true">🎨</i>
+          <div class="card">
             <h3>Visual design</h3>
             <p>Clean color, type, and spacing that guide the eye.</p>
           </div>
-          <div class="card"><i aria-hidden="true">🧩</i>
-            <h3>Design systems</h3>
-            <p>Reusable components and styles for consistency.</p>
-          </div>
-          <div class="card"><i aria-hidden="true">🧪</i>
-            <h3>Usability testing</h3>
-            <p>Watching people use it, then fixing what confuses them.</p>
-          </div>
-          <div class="card"><i aria-hidden="true">🅵</i>
-            <h3>Figma</h3>
-            <p>Auto layout, components, variants, and prototypes.</p>
-          </div>
-          <div class="card"><i aria-hidden="true">♿</i>
-            <h3>Accessibility</h3>
-            <p>Readable contrast and clear tap targets.</p>
+          <div class="card">
+            <h3>Design systems &amp; accessibility</h3>
+            <p>Reusable components, readable contrast, and clear tap targets.</p>
           </div>
         </div>
+        <p class="tools"><b>Tools:</b> Figma (auto layout, components, variants, prototypes)</p>
       </div>
     </section>
 
@@ -812,8 +856,13 @@
             <div class="thumb t1" role="img" aria-label="Zudio case study thumbnail"></div>
             <div>
               <h3>Zudio</h3>
-              <p>My first Figma project. For Zudio, I made price and discount visible on every screen where a product appears
-                and let people browse before they log in.</p>
+              <p>My first Figma project, taken from wireframe to final UI.</p>
+              <dl class="facts">
+                <div><dt>Focus</dt><dd>Shopping flow for Zudio</dd></div>
+                <div><dt>Decision</dt><dd>Show price and discount on every screen where a product appears.</dd></div>
+                <div><dt>Decision</dt><dd>Let people browse before they log in.</dd></div>
+                <!-- TODO: add <div><dt>Problem</dt><dd>...</dd></div> and <div><dt>Result</dt><dd>...</dd></div> (what was wrong, what you learned from testing) -->
+              </dl>
               <div class="tags"><span>UI design</span><span>Prototype</span><span>Figma</span></div>
               <a class="link"
                 href="https://www.figma.com/proto/SNEQSTSHIUdRHDR92ueoqM/Untitled?node-id=0-1&amp;t=wHDFRnq9I7K4iYLD-1"
@@ -824,20 +873,30 @@
             <div class="thumb t2" role="img" aria-label="Instagram case study thumbnail"></div>
             <div>
               <h3>Instagram</h3>
-              <p>I redesigned Instagram, keeping one five-item bottom bar on every main screen.</p>
+              <p>A redesign of Instagram's main screens.</p>
+              <dl class="facts">
+                <div><dt>Focus</dt><dd>Navigation and consistency</dd></div>
+                <div><dt>Decision</dt><dd>One five-item bottom bar on every main screen.</dd></div>
+                <!-- TODO: add Problem (what was inconsistent or hard to reach in the original) and Result (what you tested, what changed) -->
+              </dl>
               <div class="tags"><span>UX research</span><span>Wireframes</span></div>
               <a class="link" href="https://www.figma.com/design/SNEQSTSHIUdRHDR92ueoqM/Untitled?node-id=51-239&amp;t=K0B62upOsTJ43gUb-1" 
-              target="_blank" rel="noopener">Open the Figma prototype</a>
+              target="_blank" rel="noopener">View in Figma</a>
             </div>
           </article>
           <article class="project">
             <div class="thumb t3" role="img" aria-label="Spotify case study thumbnail"></div>
             <div>
               <h3>Spotify</h3>
-              <p>I redesigned Spotify, using the same chips, lists, and bottom navigation everywhere so the app is quick to learn.</p>
+              <p>A redesign of Spotify built on a small design system.</p>
+              <dl class="facts">
+                <div><dt>Focus</dt><dd>Learnability</dd></div>
+                <div><dt>Decision</dt><dd>The same chips, lists, and bottom navigation on every screen, so the app is quick to learn.</dd></div>
+                <!-- TODO: add Problem (what was confusing in the original) and Result (what you tested, what changed) -->
+              </dl>
               <div class="tags"><span>Web design</span><span>Design system</span></div>
               <a class="link" href="https://www.figma.com/design/SNEQSTSHIUdRHDR92ueoqM/Projects?node-id=79-291&amp;t=K0B62upOsTJ43gUb-1"
-              target="_blank" rel="noopener">Open the Figma prototype</a>
+              target="_blank" rel="noopener">View in Figma</a>
             </div>
           </article>
         </div>
@@ -849,20 +908,16 @@
         <h2>My design journey</h2>
         <ol class="timeline">
           <li>
-            <h3>Discovering UI/UX</h3>
-            <p>Realized good design is about solving people’s problems, not just making screens look nice.</p>
-          </li>
-          <li>
-            <h3>Learning Figma</h3>
-            <p>Practiced frames, auto layout, components, and styles until building screens felt natural.</p>
+            <h3>Learning the craft</h3>
+            <p>Realized good design solves people’s problems, then practiced frames, auto layout, components, and styles in Figma.</p>
           </li>
           <li>
             <h3>Building my first prototype</h3>
-            <p>Designed Zudio, my first clickable Figma project, from wireframe to final UI.</p>
+            <p>Designed Zudio from wireframe to final UI, then redesigned Instagram and Spotify.</p>
           </li>
           <li>
             <h3>What’s next</h3>
-            <p>Growing through junior UI/UX roles and freelance projects, with more case studies on the way.</p>
+            <p>Junior UI/UX roles and freelance projects, with more case studies on the way.</p>
           </li>
         </ol>
       </div>
@@ -871,7 +926,7 @@
 
     <section class="quote">
       <div class="wrap">
-        <p>I do the hard thinking so your users don't have to. And I make it look good too.</p>
+        <p>I look for what confuses people, then I fix it before it costs them time</p>
         <small>Design with empathy. Test with real people.</small>
       </div>
     </section>
@@ -905,10 +960,7 @@
         <h2>About me</h2>
         <div class="about">
           <div>
-            <p>Hi, I’m Bhavin, a UI/UX designer based in Ahmedabad, Gujarat, who loves turning real user problems into
-              clean, intuitive digital experiences. Using Figma, I move from research and wireframes to polished
-              prototypes. I bring fresh perspective, strong attention to detail, and an eagerness to learn and grow with
-              every project.</p>
+            <p>Hi, I’m Bhavin, a UI/UX designer in Ahmedabad. I learned design by rebuilding apps people use every day, like Zudio, Instagram, and Spotify, and asking why each screen works or doesn’t.</p>
             <p>I’m currently looking for junior UI/UX roles and freelance projects.</p>
           </div>
           <div class="stats">
@@ -926,6 +978,7 @@
             <h2>Let’s work together</h2>
             <p style="color:var(--muted);margin:16px 0 20px">Have a project or a role in mind? Send a message or email
               me directly.</p>
+            <a class="btn primary" href="./Bhavin.pdf" download>Download my resume</a>
             <div class="socials"><a href="https://linkedin.com/in/bhavin-nayaka-25212624a" target="_blank"
                 rel="noopener">LinkedIn</a>
               <a href="https://www.behance.net/bhavinnayaka" target="_blank" rel="noopener">Behance</a>
